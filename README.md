@@ -11,9 +11,9 @@ From Mongolia 🇲🇳
 
 [View my current UX/UI portfolio](https://monameister.com/) and explore three projects.
 
-- [Zangia Academy](https://monameister.com/zangia-academy.html
-- [Zangia Audio](https://monameister.com/zangia-audio.html
-- [Ingredient Recipe Finder](https://monameister.com/ingredient-recipe-finder.html
+- [Zangia Academy](https://monameister.com/zangia-academy)
+- [Zangia Audio](https://monameister.com/zangia-audio)
+- [MCS HR & Careers](https://monameister.com/mcs-hr-careers)
 
 ## 🚀 About Me
 - 💻 I build web apps, automation tools, and AI workflows
