@@ -1,10 +1,18 @@
 <h1 align="center">Hi, I'm Monameister 👋</h1>
 <p align="center">
-<b>Programmer • UX/UI Designer • Builder</b><br/>
+<b>Product Designer (UX/UI) • Web &amp; Mobile</b><br/>
 Mongolia 🇲🇳
 </p>
 
 ---
+
+## Portfolio
+
+[View my current UX/UI portfolio](https://monameister-portfolio.monkhnaran.workers.dev/) and explore three projects.
+
+- [Zangia Academy](https://monameister-portfolio.monkhnaran.workers.dev/zangia-academy)
+- [Zangia Audio](https://monameister-portfolio.monkhnaran.workers.dev/zangia-audio)
+- [Ingredient Recipe Finder](https://monameister-portfolio.monkhnaran.workers.dev/ingredient-recipe-finder)
 
 ## 🚀 About Me
 - 💻 I build web apps, automation tools, and AI workflows
@@ -32,7 +40,7 @@ Mongolia 🇲🇳
 - UX/UI + frontend projects
 - Practical automations for real life/work
 
-## 📫 Contact## 📫 Contact
+## 📫 Contact
 - GitHub:     https://github.com/monameister
 - Telegram:   https://t.me/monameister
 - Email:      monameister@protonmail.com
